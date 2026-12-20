@@ -1,6 +1,7 @@
 # Hi, I'm Naini Srikanth
 
 **Senior Technical & Application Support Engineer | ERP Integration**
+
 Hyderabad, India | Open to remote and on-site roles | Immediate joiner
 
 ## About Me
